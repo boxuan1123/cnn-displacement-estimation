@@ -35,7 +35,7 @@ pip install "tensorflow==2.15.*" "keras==2.15.*" "numpy<2" scipy pandas openpyxl
    - Displacement compensation and prediction.
    - Performance evaluation.
 
-2. `Datasets_50x50_F_F.npz` — `Datasets_50x50_F_F.npz` — Preprocessed dataset containing input samples and corresponding displacement labels for all three CNN stages using 50 × 50 pixel subsets.
+2. `Datasets_50x50_F_F.npz` — Preprocessed dataset containing input samples and corresponding displacement labels for all three CNN stages using 50 × 50 pixel subsets.
    [Download Dataset](https://github.com/boxuan1123/cnn-displacement-estimation/releases/download/v1.0/Datasets_50x50_F_F.npz)
    Place the downloaded file in the repository root directory before training.
 
