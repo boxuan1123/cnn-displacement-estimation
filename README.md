@@ -64,33 +64,6 @@ To train a CNN using the provided dataset, set `task_number = 1` and select the 
 
 The raw experimental images, DIC spreadsheets, and pretrained models are not included. File paths and model configurations should be adjusted according to the available data.
 
-## Hyperparameter Tuning
-
-Six hyperparameters were systematically investigated using a One-Factor-at-a-Time (OFAT) parameter study.
-
-- Subset Size
-- Number of Basic Units
-- Number of Convolutional Layers per Basic Unit
-- Number of Fully Connected Layers
-- Number of Convolutional Filters
-- Convolutional Kernel Size
-
-The network configurations were evaluated in terms of individual CNN classification accuracy, overall displacement estimation accuracy, and computational efficiency.
-
-## Experimental Results
-
-The following results were obtained using the selected network architecture with 80 × 80 pixel subsets.
-
-| Evaluation Metric | Result |
-| --- | --- |
-| F-CNN Classification Accuracy | **97.569%** |
-| S-CNN Classification Accuracy | **89.584%** |
-| T-CNN Classification Accuracy | **82.636%** |
-| Mean Absolute Percentage Error (MAPE) | **5.066%** |
-| Processing Time per Image | **1.3134 s** |
-
-The results reflect the experimental conditions of the original project and were not independently validated on a separate test dataset.
-
 ## Contact
 
 [zhangboxuannick@gmail.com](mailto:zhangboxuannick@gmail.com)
